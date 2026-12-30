@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "ivanti-connector",
   "version": "0.1.0",
   "name": "Ivanti",
@@ -206,6 +206,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -269,8 +270,7 @@
           }
         },
         "required": [
-          "id",
-          "title"
+          "id"
         ],
         "title": "DeleteResult",
         "type": "object",
@@ -508,15 +508,9 @@
           "Incident": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -590,7 +584,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -712,15 +705,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -794,7 +781,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -841,15 +827,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -923,7 +903,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -976,15 +955,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1058,7 +1031,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -1108,15 +1080,9 @@
           "ServiceRequest": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -1185,7 +1151,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -1307,15 +1272,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1384,7 +1343,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -1431,15 +1389,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1508,7 +1460,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -1561,15 +1512,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1638,7 +1583,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -1688,15 +1632,9 @@
           "Problem": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -1765,7 +1703,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -1890,15 +1827,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1967,7 +1898,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -2020,15 +1950,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -2097,7 +2021,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -2147,15 +2070,9 @@
           "ChangeRequest": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -2224,7 +2141,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -2349,15 +2265,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -2426,7 +2336,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -2479,15 +2388,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -2556,7 +2459,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -2606,15 +2508,9 @@
           "ConfigItem": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -2683,7 +2579,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -2805,15 +2700,9 @@
           "KnowledgeArticle": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -2884,7 +2773,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -3020,15 +2908,9 @@
           "GenericRecord": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -3099,7 +2981,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "rec_id"
             ],
@@ -3227,15 +3108,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -3306,7 +3181,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -3359,15 +3233,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -3438,7 +3306,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -3497,15 +3364,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -3576,7 +3437,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "rec_id"
         ],
@@ -3632,6 +3492,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3695,8 +3556,7 @@
           }
         },
         "required": [
-          "id",
-          "title"
+          "id"
         ],
         "title": "DeleteResult",
         "type": "object",
@@ -3833,7 +3693,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 698,
+  "icon_size_bytes": 273,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -3852,22 +3712,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "ivanti_sidebar",
       "slot": "left",
       "title": "Ivanti",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ivanti_connect_help",
@@ -3876,7 +3729,9 @@
       "tree": {},
       "icon": "HelpCircle",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ivanti_center",
@@ -3885,7 +3740,9 @@
       "tree": {},
       "icon": "Ticket",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ivanti_settings",
@@ -3894,7 +3751,9 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ]
 }
